@@ -3,11 +3,11 @@ This demo illustrates techniques for creating a simple blog in a PureMVC-based P
 
 * [Discussion](http://forums.puremvc.org/index.php?topic=381.0)
 
-## Status
-Production - [Version 1.1](https://github.com/PureMVC/puremvc-python-demo-gae-blog/blob/master/version.txt)
-
 ## Screenshot
 ![PureMVC Python Demo: Blog](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Python-Blog.png)
+
+## Status
+Production - [Version 1.1](https://github.com/PureMVC/puremvc-python-demo-gae-blog/blob/master/version.txt)
 
 ## Platforms / Technologies
 * [Google App Engine](http://en.wikipedia.org/wiki/Google_App_Engine)
