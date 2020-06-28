@@ -11,7 +11,7 @@ Production - [Version 1.1](https://github.com/PureMVC/puremvc-python-demo-gae-bl
 
 ## Platforms / Technologies
 * [Google App Engine](http://en.wikipedia.org/wiki/Google_App_Engine)
-* [Python](http://en.wikipedia.org/wiki/Python_(programming_language\))
+* [Python](https://en.wikipedia.org/wiki/Python_(programming_language))
 
 ## License
 * PureMVC Python / Google App Demo - Blog - Copyright © 2008 Nathan Levesque 
